@@ -786,3 +786,37 @@ input[type=submit]:hover {
   font-weight: bold;
   color:#ef5b7f
 }
+
+
+
+
+
+
+.event-container {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+}
+
+.event-title{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #0ebbc0;
+
+}
+
+.event-para{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 17px;
+  font-weight: bold;
+  max-width: 400px;
+  line-height: 1.5;
+}
+
+.event-spots{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-size: 19px;
+  font-weight: bold;
+  color: #ef5b7f;
+}
